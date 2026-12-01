@@ -1,9 +1,9 @@
 {
 	"required": true,
 	"package": "multidisplayfix.mixin",
-	"compatibilityLevel": "JAVA_21",
+	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"MouseHandlerMixin"
+		"InputConstantsMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
